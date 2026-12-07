@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>LoboTouch Privacy Policy</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<style>
+:root { --paper: #eef2f4; --ink: #142027; --muted: #536570; --line: #cfd9de; --signal: #0d7480; color-scheme: light; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --paper: #0e1418; --ink: #e3ecef; --muted: #93a7b1; --line: #2a3a43; --signal: #43c2cd; color-scheme: dark; } }
+:root[data-theme="dark"] { --paper: #0e1418; --ink: #e3ecef; --muted: #93a7b1; --line: #2a3a43; --signal: #43c2cd; color-scheme: dark; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 400 1.0625rem/1.65 "Atkinson Hyperlegible", "Segoe UI", system-ui, sans-serif; }
+main { max-width: 720px; margin: 0 auto; padding-inline: max(16px, 4vw); padding-block: 48px 64px; }
+h1, h2 { font-family: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif; line-height: 1.15; text-wrap: balance; }
+h1 { font-size: 2.2rem; margin: 0 0 6px; }
+h2 { font-size: 1.25rem; margin: 32px 0 8px; }
+p, li { color: var(--ink); }
+.meta { color: var(--muted); margin: 0 0 28px; }
+a { color: var(--signal); }
+ul { padding-left: 20px; }
+footer { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<main><h1>Privacy policy</h1><p>LoboTouch privacy policy<br>Lobocor Systems — updated 7 December 2026<br>Privacy and support: lobocor.systems@protonmail.com</p>
+<p>LoboTouch connects your Android tablet to a computer you choose. There are no developer-operated app servers, accounts, advertising, analytics or automatic crash uploads.</p>
+<p>The computer picture arrives through a USB capture card or through the optional local-network Wireless mode. Windows playback audio travels to the tablet over the local network. The tablet sends touch, pen and keyboard input to the paired PC, or Bluetooth input to a computer you pair. Picture and audio buffers are transient and are not recorded by LoboTouch. The tablet microphone is not used.</p>
+<p>In version 1.0.1 and later, PC input, wireless picture and PC audio use authenticated encryption with session keys held on the paired devices. Both components must be updated. Discovery broadcasts the PC&#39;s name, local network address and a non-secret host identifier so you can find it; this metadata is visible to your local network. The tablet sends its manufacturer and model to the PC during initial code pairing. This device label and each device’s local network address are visible on the local network during pairing. The cryptographic handshake protects the pairing credential. Bluetooth traffic uses the operating system&#39;s Bluetooth pairing and security.</p>
+<p>Settings and pairing credentials remain on your devices. Windows diagnostic logs contain connection addresses, device names, capture modes and input timing/contact coordinates for troubleshooting. Logs are local and are not uploaded automatically. Clearing Android app storage or uninstalling removes its local settings. Windows settings and logs are in %LOCALAPPDATA%\UniversalTouchBridge; uninstalling the Windows host may leave this folder for upgrades. Delete it manually to remove that local data. Remove any Bluetooth bond separately in system settings.</p>
+<p>Camera permission opens USB video capture; LoboTouch does not use the tablet&#39;s built-in cameras. Nearby devices permission enables the optional Bluetooth input mode and visibility. Network permissions support LAN discovery and communication. Notifications, if used and allowed, show the active monitor session. No microphone or broad storage permission is requested.</p>
+<p>If you email support, your email address, message, attachments and any logs you choose to send are processed to answer your request. Do not send passwords, pairing tokens or private screen content. Support mail is hosted by Proton Mail and remains until the request is resolved or you ask us to delete it, except records needed to handle an ongoing issue or legal obligation. App media/input is not sent to that mailbox. Google Play and itch.io operate their own storefronts under their own privacy terms; the optional VB-CABLE driver is supplied by VB-Audio under its own terms.</p>
+<p>LoboTouch is a computer accessory and is not directed at children. Policy updates will appear with release materials and in the app. Contact lobocor.systems@protonmail.com with privacy or deletion requests.</p><footer><a href="/">LoboCor Systems</a></footer></main>
+</body>
+</html>
